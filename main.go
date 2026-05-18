@@ -13,3 +13,4 @@ func main(){
 	target_url := os.Args[1]
 	fmt.Println("Target Url locked - ", target_url)
 }
+
