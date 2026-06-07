@@ -1,21 +1,13 @@
 package main
+
 import (
-	"encoding/json"
-	"fmt"
-	"os"
-	"net/http"
-	"sync"
+	"fmt" // 
+	"encoding/json" // translate struc obj into json
+	"net/http"  // to open a raw network socket
+	"os"  
+	"sync" // keep main function waiting until all go-routines finish there work
 )
 
-func fetch_job_board(url string, ch chan <- job_posting )
+type job_posting struct{
 
-func main(){
-	if len(os.Args) < 2{
-		fmt.Println("Please provide an URL to scrape")
-		fmt.Println("Usage go run main.go <url>")
-		os.Exit(1)
-	}
-	target_url := os.Args[1]
-	fmt.Println("Target Url locked - ", target_url)
 }
-
